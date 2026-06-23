@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   width="1440"
+   height="560"
+   preserveAspectRatio="none"
+   viewBox="0 0 1440 560"
+   id="svg13"
+   sodipodi:docname="wave.svg"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)">
+  <metadata
+     id="metadata17">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1043"
+     id="namedview15"
+     showgrid="false"
+     inkscape:zoom="0.553125"
+     inkscape:cx="291.11245"
+     inkscape:cy="36.745245"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg13" />
+  <path
+     style="fill:#c5dca0;fill-opacity:0.33816424"
+     d="M 346.50195,68.29042 C 207.07007,68.634213 69.75,158.84237 0,180.54237 v 165 c 96,38.4 288,192 480,192 192,0 288,-191.2 480,-192 192,-0.8 384,150.4 480,188 v -295 c -72,-27.4 -216,-131.2 -360,-137 -144,-5.799997 -216,114.6 -360,108 -144,-6.6 -216,-135.199997 -360,-140.999997 -4.5,-0.18125 -9.00024,-0.263043 -13.49805,-0.251953 z"
+     id="path2"
+     inkscape:connector-curvature="0" />
+  <defs
+     id="defs11">
+    <mask
+       id="SvgjsMask1050">
+      <rect
+         width="1440"
+         height="560"
+         fill="#ffffff"
+         id="rect8" />
+    </mask>
+  </defs>
+</svg>

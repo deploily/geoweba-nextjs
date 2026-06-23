@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="700"
+   height="240"
+   viewBox="2.7755576e-17 0 186.5493 63.4992"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   sodipodi:docname="geoweba_green.svg"
+   inkscape:export-filename="/home/ali/projects-python/geoweba/geoweba/static/img/geoweba_green.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#000000"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.1814286"
+     inkscape:cx="259.51487"
+     inkscape:cy="120"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer2"
+     showgrid="false"
+     showguides="false"
+     inkscape:guide-bbox="true"
+     inkscape:window-width="1366"
+     inkscape:window-height="704"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1"
+     inkscape:object-paths="true"
+     inkscape:snap-page="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:snap-midpoints="false"
+     inkscape:object-nodes="true"
+     inkscape:snap-center="true"
+     inkscape:snap-nodes="false"
+     inkscape:snap-bbox="false"
+     inkscape:snap-grids="false"
+     fit-margin-top="0"
+     fit-margin-left="1.5"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     units="px"
+     scale-x="0.26458"
+     viewbox-x="2.7755576e-17"
+     viewbox-width="124.32"
+     viewbox-height="42.72">
+    <inkscape:grid
+       type="xygrid"
+       id="grid10"
+       originx="-94.171949"
+       originy="-184.38356" />
+    <sodipodi:guide
+       position="-170.0765,47.071835"
+       orientation="1,0"
+       id="guide4744"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="22.679764,54.849844"
+       orientation="0,1"
+       id="guide4678"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="30.214883,-18.162596"
+       orientation="0,1"
+       id="guide4680"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-16.452579,29.950656"
+       orientation="1,0"
+       id="guide833"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="166.20496,-1.3580273"
+       orientation="1,0"
+       id="guide835"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Bg"
+     transform="translate(-87.701094,-63.46933)" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Logo"
+     transform="translate(-87.701094,-63.46933)">
+    <g
+       id="g4733"
+       transform="translate(74.007288,-66.94991)"
+       style="fill:#ffffff;fill-opacity:1">
+      <g
+         inkscape:label="shape"
+         transform="matrix(2.791313,0,0,2.791313,496.38043,67.066361)"
+         id="g7152"
+         style="fill:#025955;fill-opacity:1">
+        <path
+           inkscape:connector-curvature="0"
+           id="circle4947-6-7"
+           transform="matrix(0.07992084,0,0,0.07992084,-173.93103,-13.923933)"
+           d="m 147.76367,462.85547 c -18.5441,0.0863 -35.16975,13.20314 -38.95312,32.07226 -1.48288,7.39564 -0.8018,14.73716 1.59961,21.36524 0.81002,3.80741 1.69672,7.5788 2.33984,11.08594 1.09734,5.98553 1.31005,11.11745 -0.36523,14.125 -0.83708,1.50376 -2.06309,2.59906 -4.20508,3.32421 -2.142,0.7251 -5.21068,1.00174 -9.408206,0.56055 a 1.7079982,1.7079982 0 0 0 -1.417968,0.51367 c -7.428851,7.744 -13.601039,17.74728 -21.015625,25.5625 -7.414587,7.81522 -15.844752,13.44348 -28.128907,13.00196 a 1.7079982,1.7079982 0 0 0 -0.02539,0 c -12.998487,-0.16291 -21.363407,9.01654 -23.289063,19.3789 -1.916546,10.31401 2.410692,22.06332 13.964844,27.22266 11.299871,7.44416 22.645992,14.7246 32.785156,23.48633 a 1.7079982,1.7079982 0 0 0 0.02539,0.0254 c 27.61545,22.84172 58.579299,42.55456 82.576169,67.86523 a 1.7079982,1.7079982 0 0 0 0.0508,0.0742 c 7.53658,7.17998 15.45017,13.31182 24.14453,15.51758 8.69422,2.20576 18.09976,0.19924 27.6875,-8.30859 a 1.7079982,1.7079982 0 0 0 0.0508,-0.0488 c 19.09639,-18.71777 41.73124,-33.22393 64.0039,-48.38867 a 1.7079982,1.7079982 0 0 0 0.46485,-0.4629 c 1.80754,-2.72921 2.61521,-5.39166 2.54101,-7.91796 -0.0751,-2.5263 -1.01528,-4.83915 -2.41992,-6.91602 -2.80953,-4.15371 -7.42161,-7.59795 -11.7793,-11.2168 -4.35768,-3.61884 -8.42607,-7.38538 -10.38476,-11.53515 -1.95869,-4.14977 -2.09551,-8.68158 1.7832,-14.98047 a 1.7079982,1.7079982 0 0 0 0.22071,-0.61133 c 4.51246,-28.48378 -3.12307,-63.27697 -12.80079,-89.76367 2.48637,-2.91844 4.28821,-6.48244 5.0918,-10.49024 0.23648,-1.18116 0.38174,-2.36056 0.43555,-3.52929 h -0.0117 c 0.51176,-11.29706 -7.31755,-21.66103 -18.73047,-23.94922 -10.19621,-2.04434 -20.24602,2.96595 -25.04102,11.63086 l -11.93945,-4.30274 c 2.30603,-20.34851 -11.37112,-39.51348 -31.80859,-43.61132 -2.69554,-0.54066 -5.38408,-0.79169 -8.03321,-0.7793 z m 0.0137,8.5 c 2.0902,-0.007 4.21543,0.19354 6.34766,0.62109 15.45867,3.09954 25.9311,16.93631 25.21289,32.19922 -0.0751,1.57914 -0.26953,3.1704 -0.58984,4.76953 -3.42014,17.05786 -19.91856,28.04904 -36.97657,24.62891 -17.05775,-3.42019 -28.04122,-19.91659 -24.62109,-36.97461 2.99271,-14.92561 15.99485,-25.20044 30.62695,-25.24414 z m 72.125,36.60547 h 0.002 c 0.98847,-9e-4 1.99693,0.0905 3.00781,0.29297 7.328,1.46945 12.2582,7.9881 11.91211,15.21484 -0.0375,0.74724 -0.1286,1.50031 -0.28125,2.25781 -1.62123,8.08635 -9.38616,13.26 -17.47266,11.63867 -8.08612,-1.62131 -13.25234,-9.38633 -11.63086,-17.47265 1.41866,-7.07554 7.53729,-11.91784 14.46289,-11.93164 z m -33.70312,6.23633 10.93359,3.93359 c -0.007,0.0275 -0.009,0.0623 -0.0117,0.0898 -2.52499,12.59313 5.7077,24.95363 18.30079,27.47852 7.26468,1.45662 14.44863,-0.6729 19.71484,-5.14844 9.24966,25.84022 16.3152,59.37366 12.14062,86.27344 -4.10324,6.86204 -4.12392,12.91118 -1.77734,17.88281 2.38649,5.05592 6.8914,9.00888 11.31641,12.68359 4.425,3.67473 8.8091,7.11804 11.11914,10.53321 1.15489,1.70759 1.80637,3.34686 1.85742,5.08398 0.05,1.69429 -0.52554,3.57887 -1.95508,5.79102 -22.06446,15.01126 -44.68838,29.49217 -63.98047,48.38867 -8.97988,7.96847 -16.88937,9.47751 -24.58398,7.52539 -7.67522,-1.94723 -15.2065,-7.61851 -22.55664,-14.61328 l -0.0508,-0.0488 c -24.3795,-25.69756 -55.4293,-45.45101 -82.796879,-68.08398 l -0.02539,-0.0254 C 63.433324,642.94957 51.93462,635.58535 40.632812,628.13867 a 1.7079982,1.7079982 0 0 0 -0.24414,-0.12305 c -10.209227,-4.47769 -13.82044,-14.53969 -12.144531,-23.55859 1.675908,-9.0189 8.488794,-16.73672 19.892578,-16.59375 13.373357,0.46283 22.925133,-5.88954 30.669922,-14.05273 7.62079,-8.0326 13.74268,-17.7783 20.65039,-25.09766 3.907369,0.3028 7.283079,0.22546 9.824219,-0.63477 2.81316,-0.95231 4.85514,-2.70597 6.08398,-4.9121 2.45051,-4.39915 1.89766,-10.16162 0.76758,-16.34375 5.68387,7.53074 14.02466,13.09756 23.97071,15.09179 4.09167,0.82044 8.1687,0.97505 12.11523,0.54688 l 9.14258,18.21679 c -7.21226,6.76516 -11.16266,16.80943 -9.68945,27.30665 0.21145,1.50916 0.56365,2.96274 0.97656,4.38671 0.0626,0.26089 0.15429,0.51884 0.23437,0.77735 0.16517,0.52201 0.33731,1.04127 0.53125,1.55078 3.90774,10.78446 13.56957,19.07952 25.69532,20.57031 4.13384,0.50813 8.17918,0.17413 11.97656,-0.85351 l 3.48047,16.88476 c -13.12124,0.39114 -25.67375,7.25079 -32.875,18.95703 l -9.54102,-6.63476 c 0.0118,-0.0263 0.0246,-0.0506 0.0371,-0.0781 5.69826,-11.51055 0.94569,-25.58493 -10.56445,-31.2832 -11.51064,-5.69834 -25.58519,-0.94408 -31.28321,10.5664 -0.53427,1.0792 -0.97327,2.17796 -1.32812,3.29297 h 0.006 c -3.41751,10.77985 1.46088,22.82607 11.89258,27.99024 9.31959,4.6136 20.32101,2.37084 27.19531,-4.75781 l 10.42187,7.24609 c -7.49379,19.05846 0.75702,41.10372 19.4375,50.35156 19.71088,9.75782 43.72074,1.65031 53.47852,-18.06055 9.75803,-19.71086 1.65033,-43.72256 -18.06055,-53.48046 -3.73982,-1.85145 -7.63791,-3.05643 -11.56054,-3.66407 l -4.10938,-19.96093 c 8.7175,-4.66778 15.12614,-13.35396 16.41992,-23.875 0.49674,-4.04045 0.17143,-7.99024 -0.80078,-11.71289 -0.025,-0.0613 -0.0246,-0.10584 -0.0371,-0.16602 -0.12512,-0.47847 -0.27493,-0.94855 -0.42383,-1.41797 -4.3732,-14.60135 -18.89932,-24.2968 -34.43945,-22.11523 -4.12458,0.57894 -7.94774,1.94633 -11.34961,3.92187 l -7.73242,-15.4043 c 12.57281,-3.77379 22.9236,-13.6472 26.84961,-26.81835 z m -2.5957,46.96679 c 0.70501,0.0214 1.4164,0.076 2.13086,0.16406 8.98438,1.1046 16.05132,7.20993 18.83007,15.18165 0.40791,1.25968 0.73685,2.56343 0.92578,3.92187 0.16642,1.18017 0.23838,2.34586 0.22461,3.5 -0.12512,11.15723 -8.33054,20.77981 -19.73632,22.38086 -11.0124,1.54599 -21.22043,-4.91544 -24.78321,-14.98633 -6.2e-4,-0.002 6.3e-4,-0.004 0,-0.006 -0.17767,-0.49924 -0.31634,-1.01959 -0.45898,-1.53515 -0.68818,-2.69708 -0.90848,-5.56391 -0.54688,-8.50391 0.14515,-1.18217 0.37204,-2.33373 0.6836,-3.44531 2.63135,-9.40186 10.93934,-16.06307 20.63281,-16.64063 0.69243,-0.0413 1.39265,-0.0526 2.09766,-0.0312 z m -52.54102,57.15821 c 0.3587,-0.004 0.71781,0.005 1.07812,0.0273 h 0.002 c 1.92427,0.11908 3.86385,0.62278 5.71094,1.53711 7.39118,3.65898 10.37774,12.48775 6.71875,19.8789 -3.65912,7.39107 -12.49553,10.37965 -19.88672,6.72071 -6.69801,-3.31601 -9.7772,-10.88616 -7.57227,-17.77735 h -0.006 c 0.22773,-0.71333 0.51654,-1.41637 0.85938,-2.10937 2.57293,-5.1968 7.70542,-8.21533 13.0957,-8.27734 z m 65.33203,21.43359 c 4.44801,0.10491 8.94939,1.16282 13.21289,3.27344 15.5913,7.71852 21.93348,26.49644 14.21485,42.08789 -7.71852,15.59141 -26.49842,21.93532 -42.08985,14.21679 -14.12973,-6.99497 -20.6618,-23.06999 -16.01758,-37.62695 0.48048,-1.5058 1.07977,-2.99523 1.80274,-4.45703 5.30637,-10.71922 15.84372,-17.06756 26.97461,-17.48047 0.63244,-0.0235 1.26691,-0.0287 1.90234,-0.0137 z"
+           style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-feature-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#025955;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:8.50515842;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate" />
+      </g>
+      <text
+         inkscape:label="text4665"
+         id="text4665-5"
+         y="177.53293"
+         x="76.229164"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:46.00919724px;line-height:57.51149368px;font-family:Coolvetica;-inkscape-font-specification:'Coolvetica Condensed';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#025955;fill-opacity:1;stroke:none;stroke-width:0.14476748"
+         xml:space="preserve"><tspan
+           id="tspan4685-2"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:46.00919724px;line-height:57.51149368px;font-family:Coolvetica;-inkscape-font-specification:'Coolvetica Condensed';text-align:start;text-anchor:start;fill:#025955;fill-opacity:1;stroke-width:0.14476748"
+           y="177.53293"
+           x="76.229164"
+           sodipodi:role="line">GEOWEBA</tspan></text>
+    </g>
+  </g>
+  <style
+     id="style5072"
+     type="text/css">
+	.st0{fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;}
+	.st1{font-family:'Roboto-Regular';}
+	.st2{font-size:14px;}
+</style>
+  <style
+     id="style6928"
+     type="text/css">
+	.st0{fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;}
+	.st1{font-family:'Roboto-Regular';}
+	.st2{font-size:14px;}
+</style>
+  <style
+     id="style7345"
+     type="text/css">
+	.st0{fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;}
+	.st1{font-family:'Roboto-Regular';}
+	.st2{font-size:14px;}
+</style>
+</svg>
